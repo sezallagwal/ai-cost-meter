@@ -1,0 +1,11 @@
+{
+  "candidates": [{ "content": { "parts": [{ "text": "Hello!" }] } }],
+  "usageMetadata": {
+    "promptTokenCount": 200,
+    "candidatesTokenCount": 100,
+    "totalTokenCount": 300,
+    "cachedContentTokenCount": 50,
+    "thoughtsTokenCount": 25
+  },
+  "modelVersion": "gemini-2.5-flash"
+}

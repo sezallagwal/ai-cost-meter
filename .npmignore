@@ -1,0 +1,15 @@
+src/
+tests/
+coverage/
+node_modules/
+.gitignore
+.npmignore
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+CONTRIBUTING.md
+CHANGELOG.md
